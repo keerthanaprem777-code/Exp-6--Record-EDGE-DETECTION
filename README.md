@@ -49,8 +49,8 @@ Display all edge-detected images for comparison.
 
 ## Developed By
 
-- **Name:** Indhu V
-- **Register No:** 212225240132
+- **Name:** Keerthana P
+- **Register No:** 212225240071
 
 ---
 
